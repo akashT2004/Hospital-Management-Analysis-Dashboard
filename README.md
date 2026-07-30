@@ -1,6 +1,6 @@
-# 🏥 Hospital Management Analytics Dashboard
+#  Hospital Management Analytics Dashboard
 
-## 📌 Project Overview
+##  Project Overview
 
 The **Hospital Management Analytics Dashboard** is an end-to-end Business Intelligence project developed using **MySQL** and **Power BI**. The objective of this project is to transform raw hospital operational and financial data into interactive dashboards that help hospital administrators, finance teams, and operational managers make data-driven decisions.
 
@@ -10,7 +10,7 @@ Instead of analyzing raw database tables, the dashboard provides meaningful KPIs
 
 ---
 
-# 🎯 Project Objectives
+#  Project Objectives
 
 The primary objectives of this project are:
 
@@ -24,7 +24,7 @@ The primary objectives of this project are:
 
 ---
 
-# 🏥 Business Problem
+#  Business Problem
 
 Hospitals generate large volumes of data every day, including:
 
@@ -43,7 +43,7 @@ This project solves that problem by creating an interactive Power BI dashboard t
 
 ---
 
-# 🛠️ Technology Stack
+#  Technology Stack
 
 | Technology | Purpose |
 |------------|---------|
@@ -56,7 +56,7 @@ This project solves that problem by creating an interactive Power BI dashboard t
 
 ---
 
-# 🗂️ Database Structure
+#  Database Structure
 
 The project is based on a normalized relational database.
 
@@ -79,7 +79,7 @@ The tables are connected using Primary Keys and Foreign Keys to simulate a real 
 
 ---
 
-# 🔄 ETL Process
+#  ETL Process
 
 The data preparation process included:
 
@@ -93,7 +93,7 @@ The data preparation process included:
 
 ---
 
-# 📊 Data Modeling
+#  Data Modeling
 
 The dashboard follows a relational data model where tables are connected using:
 
@@ -108,7 +108,7 @@ Proper relationships enable cross-filtering between visuals and dynamic dashboar
 
 ---
 
-# 📐 DAX Measures
+#  DAX Measures
 
 The following reusable measures were created:
 
@@ -129,13 +129,13 @@ Creating measures instead of using raw columns improves report performance and e
 
 ---
 
-# 📊 Dashboard Pages
+#  Dashboard Pages
 
 The report consists of **three interactive dashboard pages**.
 
 ---
 
-# 📍 Page 1 – Executive Dashboard
+#  Page 1 – Executive Dashboard
 
 ## Purpose
 
@@ -168,7 +168,7 @@ Provides a high-level overview of hospital performance for executives and admini
 
 ---
 
-# 📍 Page 2 – Patient Details & Demographics
+#  Page 2 – Patient Details & Demographics
 
 ## Purpose
 
@@ -202,7 +202,7 @@ Provides demographic analysis and detailed patient records.
 
 ---
 
-# 📍 Page 3 – Financial Analytics
+#  Page 3 – Financial Analytics
 
 ## Purpose
 
@@ -240,7 +240,7 @@ Includes:
 
 ---
 
-# 📈 Key Business Insights
+#  Key Business Insights
 
 This dashboard enables hospital management to:
 
@@ -256,7 +256,7 @@ This dashboard enables hospital management to:
 
 ---
 
-# 📊 Power BI Visualizations Used
+#  Power BI Visualizations Used
 
 - Card
 - Line Chart
@@ -270,7 +270,7 @@ Each visualization was selected based on the type of business question it answer
 
 ---
 
-# 📁 Project Workflow
+#  Project Workflow
 
 ```
 Synthetic Dataset
@@ -296,7 +296,7 @@ Business Insights
 
 ---
 
-# 📸 Dashboard Preview
+#  Dashboard Preview
 
 ## Executive Dashboard
 
@@ -316,7 +316,7 @@ Business Insights
 
 ---
 
-# 🚀 Business Benefits
+#  Business Benefits
 
 This solution helps hospitals to:
 
@@ -330,7 +330,7 @@ This solution helps hospitals to:
 
 ---
 
-# 💡 Skills Demonstrated
+#  Skills Demonstrated
 
 - SQL
 - MySQL Database Design
@@ -346,7 +346,7 @@ This solution helps hospitals to:
 
 ---
 
-# 📚 Future Enhancements
+#  Future Enhancements
 
 Potential improvements include:
 
